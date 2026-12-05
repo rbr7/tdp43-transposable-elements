@@ -7,17 +7,17 @@ isn't one pipeline that you can run from start to finish with a single command.
 
 ## Project areas
 
-- **`crypte-majiq-synapse/`** — MAJIQ/VOILA analysis of the Liu cohort, crypTE
+- **`crypte-majiq-synapse/`** : MAJIQ/VOILA analysis of the Liu cohort, crypTE
   exon calls, Synapse-backed file transfer, TE-count notebooks, and
   cross-modal TDP-43 plots. The main MAJIQ entry point is
   `run_liu_majiq_crypte_workflow.sh`.
-- **`dsrna-dsrip-te-rnaseq/`** — repeat quantification, dsRNA editing and
+- **`dsrna-dsrip-te-rnaseq/`** : repeat quantification, dsRNA editing and
   overlap analyses, dsRIP differential expression, SPRINT, and TE/ISG
   comparisons. Rediscovered-repeat analyses are in `rediscover-te-dsrna/`.
-- **`hpc-pipeline-jobs/`** — cluster job scripts for FASTQ conversion,
+- **`hpc-pipeline-jobs/`** - - cluster job scripts for FASTQ conversion,
   trimming, Salmon, reference indexing, and nf-core RNA-seq.
-- **`tbk1-kd-rnaseq/`** — TBK1 knockdown differential-expression analysis.
-- **`tdp43-cryptic-transcript-prediction/`** — ROSMAP analysis of TDP-43-related
+- **`tbk1-kd-rnaseq/`** : TBK1 knockdown differential-expression analysis.
+- **`tdp43-cryptic-transcript-prediction/`** :- ROSMAP analysis of TDP-43-related
   cryptic-transcript predictions.
 
 The top level also has a few standalone alignment, QC, trimming, and
